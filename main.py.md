@@ -1,20 +1,18 @@
 Main file of bot. Running this runs the bot.
-
-#### Imports:
+#### Imports
 * discord, discord.ext (commands, tasks)
 * os
 * asyncio
 * loggers.logger
 * os (path)
 * config
-
-### change_presence() function:
+### change_presence() function
 ##### task loop (60 seconds)
 Used to change presence activity of bot every 60 seconds.
 
 There are 3 different activities built in but more can be added. 
 
-### on_ready() event:
+### on_ready() event
 Triggers when bot is ready.
 
 Checks if debug channel exist. If it does, sends a message about where it is hosted. *Check `exists` for more*,
