@@ -15,4 +15,4 @@ Bot's secrets keys and configurations are stored here. It will be created after 
 
 ### Debug
 * DEBUG -> ID of channel where logs are sent to. 
- * Where slash commands appear first (future feature).
+    * Where slash commands appear first (future feature).
