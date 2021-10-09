@@ -1,4 +1,9 @@
 Main file of bot. Running this runs the bot.
+
+
+***
+
+
 #### Imports
 * discord, discord.ext (commands, tasks)
 * os
@@ -6,11 +11,21 @@ Main file of bot. Running this runs the bot.
 * loggers.logger
 * os (path)
 * config
+
+
+***
+
+
 ### change_presence() function
 ##### task loop (60 seconds)
 Used to change presence activity of bot every 60 seconds.
 
 There are 3 different activities built in but more can be added. 
+
+
+***
+
+
 
 ### on_ready() event
 Triggers when bot is ready.
@@ -18,6 +33,11 @@ Triggers when bot is ready.
 Checks if debug channel exist. If it does, sends a message about where it is hosted. *Check `exists` for more*,
 
 Prints `Ready to go` and starts the `change_presence` task.
+
+
+***
+
+
 
 ### load() command
 args:
@@ -32,6 +52,11 @@ Reacts with `👍` if cog was successfully loaded.
 Puts a message on terminal as well.
 Logs use to `admin_logger`
 
+
+***
+
+
+
 ### load() error
 args:
 * ctx: discord.Context -> Default context that Discord sends.
@@ -43,6 +68,11 @@ If error is different than those than it raises it.
 PS. Support for more errors will be added once I start getting them.
 
 Logs the error to `admin_logger`
+
+
+***
+
+
 
 ### unload() command
 args:
@@ -57,6 +87,11 @@ Reacts with `👍` if cog was successfully unloaded.
 Puts a message on terminal as well.
 Logs use to `admin_logger`
 
+
+***
+
+
+
 ### load() error
 args:
 * ctx: discord.Context -> Default context that Discord sends.
@@ -68,6 +103,11 @@ If error is different than those than it raises it.
 PS. Support for more errors will be added once I start getting them.
 
 Logs the error to `admin_logger`
+
+
+***
+
+
 
 ### reload() command
 args:
@@ -84,6 +124,11 @@ Reacts with `👍` if cog was successfully reloaded.
 Puts a message on terminal as well.
 Logs use to `admin_logger`
 
+
+***
+
+
+
 ### reload() error
 args:
 * ctx: discord.Context -> Default context that Discord sends.
@@ -97,7 +142,17 @@ PS. Support for more errors will be added once I start getting them.
 Logs the error to `admin_logger`
 
 
-#### _A for loop is set here to load all cogs when starting the bot_
+***
+
+
+
+
+_A for loop is set here to load all cogs when starting the bot_
+
+
+***
+
+
 
 ### on_command_error() event
 This gets triggered when there is an error.
