@@ -28,4 +28,10 @@ debug:int -> A channel ID where the bot will send logs and error messages. Bot m
 Optional questions:
 Asks the user if they have a database setup. If yes the lets them enter database information. If no, then asks them to setup one and exits.
 
-Another question asked is they want to setup a debug channel. If no then continous without it. If yes then asks for channel ID and updates the `config.py`.
+Another question asked is they want to setup a debug channel. If no then continuous without it. If yes then asks for channel ID and updates the `config.py`.
+
+#### To-Do
+* Make it so that it deletes the contents of previous before writing a new one.
+* Make it so that it asks again for some questions instead of exiting.
+* A local JSON document for ATKs so that users can skip the need of a database.
+* Make debug channel actually receive logs.
